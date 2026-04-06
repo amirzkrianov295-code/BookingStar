@@ -1,0 +1,131 @@
+[
+  {
+    "name": "1100 Karaoke & Restaurant",
+    "cuisine": "Паназиатская / Казахская",
+    "avgCheck": 8500,
+    "rating": 9.2,
+    "address": "пр. Туран, 24, 11 этаж",
+    "city": "Астана",
+    "tagline": "Пой. Ешь. Живи",
+    "description": "Ресторан на 11-м этаже с панорамным видом на ночную Астану. VIP-залы для пения, живая музыка и богатое меню.",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80",
+    "coverImage": "https://images.unsplash.com/photo-1514190051997-0f6f39ca5cde?w=1200&q=80",
+    "tables": [
+      { "tableId": "T1", "seats": 2,  "time": "18:00", "available": true },
+      { "tableId": "T2", "seats": 4,  "time": "18:00", "available": true },
+      { "tableId": "T3", "seats": 6,  "time": "19:00", "available": true },
+      { "tableId": "T4", "seats": 4,  "time": "19:30", "available": true },
+      { "tableId": "T5", "seats": 8,  "time": "20:00", "available": true },
+      { "tableId": "T6", "seats": 2,  "time": "20:30", "available": true }
+    ],
+    "menu": {
+      "Холодные закуски": [
+        { "name": "Карпаччо из говядины",    "price": 2800, "description": "С трюфельным маслом и пармезаном" },
+        { "name": "Тартар из лосося",         "price": 3200, "description": "С авокадо и икрой тобико" },
+        { "name": "Плато с сырами",           "price": 4500, "description": "5 видов сыра, виноград, мёд, крекеры" },
+        { "name": "Ассорти сашими",           "price": 5200, "description": "Лосось, тунец, дорадо, гребешок" },
+        { "name": "Бастурма с лепёшкой",      "price": 1800, "description": "Казахская вяленая говядина" }
+      ],
+      "Горячее": [
+        { "name": "Бешбармак классический",   "price": 4200,  "description": "Конина, баранина, нарын, сорпа" },
+        { "name": "Томагавк-стейк",           "price": 12500, "description": "600г, соус демиглас, картофель гратен" },
+        { "name": "Морской окунь на гриле",   "price": 5800,  "description": "С соусом из шафрана и овощами" },
+        { "name": "Утка конфи",               "price": 6200,  "description": "С вишнёвым соусом и пюре из пастернака" },
+        { "name": "Паста с трюфелем",         "price": 3800,  "description": "Тальятелле, летний трюфель, пармезан" }
+      ],
+      "Напитки": [
+        { "name": "Коктейль «Астана»",        "price": 1800, "description": "Авторский коктейль с саке и юзу" },
+        { "name": "Мохито с базиликом",       "price": 1600, "description": "Белый ром, базилик, лайм" },
+        { "name": "Свежевыжатый сок",         "price": 900,  "description": "Апельсин, грейпфрут или яблоко" },
+        { "name": "Чай казахский",            "price": 600,  "description": "С молоком и лепёшкой баурсак" },
+        { "name": "Минеральная вода",         "price": 400,  "description": "Borjomi или Evian, 0.5л" }
+      ]
+    }
+  },
+  {
+    "name": "Mozhem Restaurant",
+    "cuisine": "Европейская / Fusion",
+    "avgCheck": 6500,
+    "rating": 9.0,
+    "address": "ул. Кенесары, 40",
+    "city": "Астана",
+    "tagline": "Всё возможно",
+    "description": "Авторская кухня от шеф-повара Антона Кима. Открытая кухня, уютные кабинки, лучший бранч в Астане по выходным.",
+    "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80",
+    "coverImage": "https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=1200&q=80",
+    "tables": [
+      { "tableId": "T1", "seats": 2,  "time": "18:00", "available": true },
+      { "tableId": "T2", "seats": 2,  "time": "18:30", "available": true },
+      { "tableId": "T3", "seats": 4,  "time": "19:00", "available": true },
+      { "tableId": "T4", "seats": 4,  "time": "19:30", "available": true },
+      { "tableId": "T5", "seats": 6,  "time": "20:00", "available": true },
+      { "tableId": "T6", "seats": 8,  "time": "20:30", "available": true }
+    ],
+    "menu": {
+      "Закуски": [
+        { "name": "Крудите с хумусом",         "price": 1800, "description": "Свежие овощи, домашний хумус, питта" },
+        { "name": "Брускетта с рикоттой",      "price": 1500, "description": "Томаты конкасе, базиликовое масло" },
+        { "name": "Тартар из говядины",        "price": 3500, "description": "С каперсами, желтком и горчицей дижон" },
+        { "name": "Гребешок с горошком",       "price": 4200, "description": "Морской гребешок, крем-пюре из горошка" },
+        { "name": "Суп мисо с тофу",           "price": 1200, "description": "Классический японский суп" }
+      ],
+      "Основные блюда": [
+        { "name": "Рибай на кости",            "price": 9800,  "description": "400г, зелёное масло, кукуруза гриль" },
+        { "name": "Лосось с мисо",             "price": 5500,  "description": "Филе лосося, мисо-глазурь, эдамаме" },
+        { "name": "Ризотто с грибами",         "price": 3800,  "description": "Арборио, белые грибы, трюфельное масло" },
+        { "name": "Куриное бедро конфи",       "price": 4200,  "description": "С печёным чесноком и гратеном" },
+        { "name": "Паста карбонара",           "price": 2900,  "description": "Спагетти, панчетта, яйцо, пармезан" }
+      ],
+      "Напитки": [
+        { "name": "Авторский лимонад",         "price": 1200, "description": "Клубника, базилик, лимон" },
+        { "name": "Эспрессо",                  "price": 700,  "description": "Двойной шот арабики" },
+        { "name": "Матча латте",               "price": 1100, "description": "Японский чай маття с молоком" },
+        { "name": "Сангрия белая",             "price": 1600, "description": "Белое вино, персик, мята" },
+        { "name": "Вода с огурцом",            "price": 400,  "description": "Детокс-вода, 0.5л" }
+      ]
+    }
+  },
+  {
+    "name": "Nauryz Ethno Restaurant",
+    "cuisine": "Казахская / Центральноазиатская",
+    "avgCheck": 5500,
+    "rating": 8.8,
+    "address": "пр. Республики, 5",
+    "city": "Астана",
+    "tagline": "Вкус степи в сердце столицы",
+    "description": "Аутентичный казахский ресторан в юрте-ресторане площадью 800 кв.м. Живая домбра каждый вечер, традиционные казахские блюда.",
+    "image": "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=800&q=80",
+    "coverImage": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200&q=80",
+    "tables": [
+      { "tableId": "T1", "seats": 4,  "time": "18:00", "available": true },
+      { "tableId": "T2", "seats": 6,  "time": "18:00", "available": true },
+      { "tableId": "T3", "seats": 8,  "time": "19:00", "available": true },
+      { "tableId": "T4", "seats": 10, "time": "19:00", "available": true },
+      { "tableId": "T5", "seats": 4,  "time": "20:00", "available": true },
+      { "tableId": "T6", "seats": 6,  "time": "20:30", "available": true }
+    ],
+    "menu": {
+      "Традиционные закуски": [
+        { "name": "Казы с луком",              "price": 2200, "description": "Конская колбаса, домашние маринованные огурцы" },
+        { "name": "Жент",                      "price": 800,  "description": "Традиционное казахское угощение из проса" },
+        { "name": "Курт",                      "price": 600,  "description": "Сухой кисломолочный продукт" },
+        { "name": "Самса с бараниной",         "price": 1200, "description": "Слоёная самса из тандыра, 3 штуки" },
+        { "name": "Чак-чак",                   "price": 900,  "description": "Медовое казахское лакомство" }
+      ],
+      "Основные блюда": [
+        { "name": "Бешбармак Гранд",           "price": 5500,  "description": "Конина + баранина + нарын + сорпа в чаше" },
+        { "name": "Куырдак",                   "price": 3800,  "description": "Жареные субпродукты с картофелем" },
+        { "name": "Манты",                     "price": 2400,  "description": "10 штук с бараниной и луком, со сметаной" },
+        { "name": "Шашлык из баранины",        "price": 4500,  "description": "1 кг, маринованный в специях" },
+        { "name": "Плов по-казахски",          "price": 3200,  "description": "С бараниной, морковью и изюмом" }
+      ],
+      "Напитки": [
+        { "name": "Кумыс",                     "price": 700,  "description": "Традиционный кисломолочный напиток из кобыльего молока" },
+        { "name": "Шубат",                     "price": 800,  "description": "Кисломолочный напиток из верблюжьего молока" },
+        { "name": "Чай по-казахски",           "price": 500,  "description": "С молоком, баурсаками и ак-нан" },
+        { "name": "Квас домашний",             "price": 600,  "description": "Холодный квас на ржаном хлебе" },
+        { "name": "Компот из сухофруктов",     "price": 400,  "description": "Яблоко, слива, курага, изюм" }
+      ]
+    }
+  }
+]

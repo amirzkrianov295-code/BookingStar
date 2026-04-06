@@ -1,0 +1,96 @@
+[
+  {
+    "category": "sports",
+    "title": "Barys — Avangard",
+    "subtitle": "KHL · Регулярный чемпионат",
+    "date": "2025-04-12",
+    "time": "19:30",
+    "venue": "Barys Arena",
+    "address": "пр. Туран, 57, Астана",
+    "city": "Астана",
+    "price": 4500,
+    "priceMax": 28000,
+    "image": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=1200&q=80",
+    "heroImage": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?w=1400&q=80",
+    "description": "Легендарное противостояние «Барыса» и омского «Авангарда» — хоккейный матч, который нельзя пропустить. «Барыс» борется за место в плей-офф КХЛ. Горячая атмосфера, 12 000 болельщиков и два сильнейших состава.",
+    "tags": ["Хоккей", "КХЛ", "Barys Arena"],
+    "seatsTotal": 12000,
+    "seatsLeft": 3240,
+    "sections": [
+      { "name": "Трибуна A", "price": 4500,  "color": "#3B82F6", "available": 1500, "total": 1500 },
+      { "name": "Трибуна B", "price": 6800,  "color": "#8B5CF6", "available": 1200, "total": 1200 },
+      { "name": "VIP-ложи",  "price": 28000, "color": "#F59E0B", "available": 540,  "total": 540  }
+    ]
+  },
+  {
+    "category": "sports",
+    "title": "Barys — Dinamo Riga",
+    "subtitle": "KHL · Плей-офф · 1/4 финала",
+    "date": "2025-04-19",
+    "time": "18:00",
+    "venue": "Barys Arena",
+    "address": "пр. Туран, 57, Астана",
+    "city": "Астана",
+    "price": 6000,
+    "priceMax": 35000,
+    "image": "https://images.unsplash.com/photo-1515703407324-5f753afd8be8?w=1200&q=80",
+    "heroImage": "https://images.unsplash.com/photo-1515703407324-5f753afd8be8?w=1400&q=80",
+    "description": "Плей-офф КХЛ — «Барыс» встречает «Динамо Рига» в борьбе за полуфинал. Каждый гол на вес золота. Поддержи свою команду вживую! Арена вместимостью 12 000 зрителей будет переполнена — бронируй заранее.",
+    "tags": ["Хоккей", "КХЛ", "Плей-офф"],
+    "seatsTotal": 12000,
+    "seatsLeft": 1890,
+    "sections": [
+      { "name": "Трибуна A", "price": 6000,  "color": "#3B82F6", "available": 900,  "total": 1500 },
+      { "name": "Трибуна B", "price": 9500,  "color": "#8B5CF6", "available": 750,  "total": 1200 },
+      { "name": "VIP-ложи",  "price": 35000, "color": "#F59E0B", "available": 240,  "total": 540  }
+    ]
+  },
+  {
+    "category": "concert",
+    "title": "Dimash World Tour: Astana",
+    "subtitle": "Сольный концерт · Мировое турне 2025",
+    "date": "2025-05-03",
+    "time": "20:00",
+    "venue": "Astana Arena",
+    "address": "ул. Туран, 57/1, Астана",
+    "city": "Астана",
+    "price": 15000,
+    "priceMax": 120000,
+    "image": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1200&q=80",
+    "heroImage": "https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=1400&q=80",
+    "description": "Казахстанский певец с феноменальным диапазоном голоса возвращается домой в рамках мирового турне 2025. Dimash Kudaibergen выступит на главной арене страны. 30 000 зрителей, грандиозное световое шоу и эксклюзивная программа.",
+    "tags": ["Концерт", "Димаш", "Astana Arena", "Мировое турне"],
+    "seatsTotal": 30000,
+    "seatsLeft": 8500,
+    "sections": [
+      { "name": "Фан-зона (стоячие)",   "price": 15000,  "color": "#10B981", "available": 5000, "total": 8000  },
+      { "name": "Трибуна",              "price": 28000,  "color": "#3B82F6", "available": 2800, "total": 12000 },
+      { "name": "Партер (сидячие)",     "price": 55000,  "color": "#8B5CF6", "available": 600,  "total": 6000  },
+      { "name": "VIP Platinum",         "price": 120000, "color": "#F59E0B", "available": 100,  "total": 500   }
+    ]
+  },
+  {
+    "category": "concert",
+    "title": "Massive Attack: Mezzanine XXV",
+    "subtitle": "Электронная музыка · Тур в честь 25-летия альбома",
+    "date": "2025-05-17",
+    "time": "21:00",
+    "venue": "Barys Arena",
+    "address": "пр. Туран, 57, Астана",
+    "city": "Астана",
+    "price": 18000,
+    "priceMax": 85000,
+    "image": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=1200&q=80",
+    "heroImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1400&q=80",
+    "description": "Легенды трип-хопа Massive Attack привозят в Астану своё культовое шоу в честь 25-летия альбома Mezzanine. Незабываемое аудиовизуальное путешествие с треками Angel, Teardrop и Risingson живьём.",
+    "tags": ["Концерт", "Электронная музыка", "Трип-хоп", "Barys Arena"],
+    "seatsTotal": 12000,
+    "seatsLeft": 4200,
+    "sections": [
+      { "name": "Стоячий партер",       "price": 18000, "color": "#10B981", "available": 2500, "total": 4000 },
+      { "name": "Сидячая трибуна",      "price": 32000, "color": "#3B82F6", "available": 1400, "total": 5000 },
+      { "name": "Премиум сектор",       "price": 55000, "color": "#8B5CF6", "available": 250,  "total": 2000 },
+      { "name": "VIP",                  "price": 85000, "color": "#F59E0B", "available": 50,   "total": 500  }
+    ]
+  }
+]

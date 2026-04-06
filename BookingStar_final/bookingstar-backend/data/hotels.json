@@ -1,0 +1,122 @@
+[
+  {
+    "name": "The Ritz-Carlton Astana",
+    "stars": 5,
+    "rating": 9.4,
+    "location": "пр. Дипломатический, 3",
+    "city": "Астана",
+    "tagline": "Легендарная роскошь в сердце столицы",
+    "description": "Флагманский отель Астаны в здании «Пирамиды знаний». Бассейн с видом на EXPO, спа на 2 500 кв.м, ресторан с авторской кухней.",
+    "images": [
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&q=80",
+      "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800&q=80",
+      "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800&q=80"
+    ],
+    "amenities": ["Wi-Fi", "Парковка", "Завтрак", "Спа", "Бассейн", "Фитнес", "Ресторан", "Бар"],
+    "rooms": [
+      { "type": "Стандарт",       "price": 45000,  "available": 10, "total": 10, "size": "32 кв.м",  "beds": "2 односпальных" },
+      { "type": "Делюкс",         "price": 68000,  "available": 10, "total": 10, "size": "45 кв.м",  "beds": "Двуспальная" },
+      { "type": "Люкс",           "price": 120000, "available": 10, "total": 10, "size": "68 кв.м",  "beds": "Кинг-сайз" },
+      { "type": "Премиум люкс",   "price": 185000, "available": 10, "total": 10, "size": "95 кв.м",  "beds": "Кинг-сайз + диван" },
+      { "type": "Суперлюкс",      "price": 280000, "available": 10, "total": 10, "size": "150 кв.м", "beds": "Кинг-сайз" },
+      { "type": "Президентский",  "price": 550000, "available": 10, "total": 10, "size": "320 кв.м", "beds": "Кинг-сайз" }
+    ]
+  },
+  {
+    "name": "Hilton Astana",
+    "stars": 5,
+    "rating": 9.1,
+    "location": "пр. Достык, 2",
+    "city": "Астана",
+    "tagline": "Современный комфорт в центре города",
+    "description": "Отель в 30-этажной башне с панорамным видом на Байтерек. Конференц-залы, Executive Lounge, инфинити-бассейн на крыше.",
+    "images": [
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800&q=80",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800&q=80",
+      "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800&q=80",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800&q=80"
+    ],
+    "amenities": ["Wi-Fi", "Парковка", "Завтрак", "Бассейн", "Фитнес", "Ресторан", "Консьерж"],
+    "rooms": [
+      { "type": "Стандарт",       "price": 38000,  "available": 10, "total": 10, "size": "30 кв.м",  "beds": "2 односпальных" },
+      { "type": "Делюкс",         "price": 58000,  "available": 10, "total": 10, "size": "42 кв.м",  "beds": "Двуспальная" },
+      { "type": "Люкс",           "price": 98000,  "available": 10, "total": 10, "size": "62 кв.м",  "beds": "Кинг-сайз" },
+      { "type": "Премиум люкс",   "price": 155000, "available": 10, "total": 10, "size": "88 кв.м",  "beds": "Кинг-сайз" },
+      { "type": "Суперлюкс",      "price": 240000, "available": 10, "total": 10, "size": "135 кв.м", "beds": "Кинг-сайз" },
+      { "type": "Исполнительный", "price": 420000, "available": 10, "total": 10, "size": "280 кв.м", "beds": "Кинг-сайз" }
+    ]
+  },
+  {
+    "name": "Rixos President Astana",
+    "stars": 5,
+    "rating": 9.0,
+    "location": "пр. Абылай хана, 2",
+    "city": "Астана",
+    "tagline": "Турецкое гостеприимство в казахской столице",
+    "description": "Величественный отель в стиле неоклассицизма рядом с Акордой. Аквапарк, хаммам, семейные апартаменты.",
+    "images": [
+      "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80",
+      "https://images.unsplash.com/photo-1563911302283-d2bc129e7570?w=800&q=80",
+      "https://images.unsplash.com/photo-1549294413-26f195471a28?w=800&q=80",
+      "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&q=80"
+    ],
+    "amenities": ["Wi-Fi", "Парковка", "Завтрак", "Аквапарк", "Хаммам", "Фитнес", "5 ресторанов"],
+    "rooms": [
+      { "type": "Стандарт",       "price": 42000,  "available": 10, "total": 10, "size": "34 кв.м",  "beds": "2 односпальных" },
+      { "type": "Делюкс",         "price": 65000,  "available": 10, "total": 10, "size": "48 кв.м",  "beds": "Двуспальная" },
+      { "type": "Люкс",           "price": 110000, "available": 10, "total": 10, "size": "70 кв.м",  "beds": "Кинг-сайз" },
+      { "type": "Семейный люкс",  "price": 165000, "available": 10, "total": 10, "size": "110 кв.м", "beds": "2 кинг-сайз" },
+      { "type": "Суперлюкс",      "price": 260000, "available": 10, "total": 10, "size": "145 кв.м", "beds": "Кинг-сайз" },
+      { "type": "Президентский",  "price": 500000, "available": 10, "total": 10, "size": "300 кв.м", "beds": "Кинг-сайз" }
+    ]
+  },
+  {
+    "name": "Hotel Kazakhstan",
+    "stars": 4,
+    "rating": 8.5,
+    "location": "ул. Бейбитшилик, 57",
+    "city": "Астана",
+    "tagline": "Казахстанское гостеприимство с историей",
+    "description": "Знаковый отель, открытый в 1977 году и полностью реновированный. Центр города, вид на площадь Республики, конференц-залы.",
+    "images": [
+      "https://images.unsplash.com/photo-1455587734955-081b22074882?w=800&q=80",
+      "https://images.unsplash.com/photo-1568084680786-a84f91d1153c?w=800&q=80",
+      "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=800&q=80",
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80"
+    ],
+    "amenities": ["Wi-Fi", "Парковка", "Завтрак", "Фитнес", "Ресторан", "Конференц-зал", "Бизнес-центр"],
+    "rooms": [
+      { "type": "Стандарт",       "price": 22000, "available": 10, "total": 10, "size": "28 кв.м",  "beds": "2 односпальных" },
+      { "type": "Улучшенный",     "price": 32000, "available": 10, "total": 10, "size": "35 кв.м",  "beds": "Двуспальная" },
+      { "type": "Делюкс",         "price": 48000, "available": 10, "total": 10, "size": "45 кв.м",  "beds": "Кинг-сайз" },
+      { "type": "Бизнес люкс",    "price": 75000, "available": 10, "total": 10, "size": "65 кв.м",  "beds": "Кинг-сайз" },
+      { "type": "Люкс",           "price": 120000,"available": 10, "total": 10, "size": "90 кв.м",  "beds": "Кинг-сайз + диван" },
+      { "type": "Апартаменты",    "price": 180000,"available": 10, "total": 10, "size": "160 кв.м", "beds": "2 кинг-сайз" }
+    ]
+  },
+  {
+    "name": "Ramada by Wyndham Astana",
+    "stars": 4,
+    "rating": 8.2,
+    "location": "пр. Сарыарка, 28",
+    "city": "Астана",
+    "tagline": "Комфорт и стиль для деловых путешественников",
+    "description": "Современный бизнес-отель рядом с аэропортом и деловым центром. Конференц-залы вместимостью до 500 человек, трансфер 24/7.",
+    "images": [
+      "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?w=800&q=80",
+      "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80",
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=800&q=80",
+      "https://images.unsplash.com/photo-1549144511-f099e773c147?w=800&q=80"
+    ],
+    "amenities": ["Wi-Fi", "Парковка", "Завтрак", "Фитнес", "Бизнес-центр", "Трансфер", "Ресторан"],
+    "rooms": [
+      { "type": "Стандарт",        "price": 18000, "available": 10, "total": 10, "size": "26 кв.м",  "beds": "2 односпальных" },
+      { "type": "Улучшенный",      "price": 26000, "available": 10, "total": 10, "size": "32 кв.м",  "beds": "Двуспальная" },
+      { "type": "Бизнес",          "price": 38000, "available": 10, "total": 10, "size": "40 кв.м",  "beds": "Кинг-сайз" },
+      { "type": "Джуниор сьют",    "price": 58000, "available": 10, "total": 10, "size": "55 кв.м",  "beds": "Кинг-сайз" },
+      { "type": "Сьют",            "price": 90000, "available": 10, "total": 10, "size": "80 кв.м",  "beds": "Кинг-сайз + диван" },
+      { "type": "Панорамный сьют", "price": 140000,"available": 10, "total": 10, "size": "120 кв.м", "beds": "Кинг-сайз" }
+    ]
+  }
+]
